@@ -1,0 +1,171 @@
+Restaurant Name,Online_Order,Book_Table,Rate,Votes,Approx_Cost(For Two People),Listed_In(Type)
+Hardee's,Yes,No,4.8/5,19,7848,Fast Food
+Domino's,Yes,No,4.4/5,29,12648,Fast Food
+Ichiban Boshi,Yes,No,4.1/5,31,11494,Casual Dining
+Pad Thai Street,Yes,No,4.6/5,27,9608,Fast Food
+Pizza Hut,Yes,No,3.9/5,25,10078,Fast Food
+Burger King,Yes,No,4.8/5,36,7404,Fast Food
+Momo Magic,Yes,No,3.8/5,29,6652,Fast Food
+Popeyes,Yes,No,4.5/5,20,10494,Fast Food
+Falafel House,Yes,No,4.4/5,23,11287,Fast Food
+Starbucks,Yes,No,4.9/5,25,5440,Cafe
+Crispy Wings,Yes,No,4.3/5,15,7510,Fast Food
+Pizza Hut,Yes,No,3.2/5,25,13168,Fast Food
+Burger King,Yes,No,4.9/5,35,7286,Fast Food
+Domino's,Yes,No,4.8/5,36,13277,Fast Food
+McDonald's,Yes,No,3.7/5,25,8910,Fast Food
+Peri Peri,Yes,No,4.9/5,26,10689,Casual Dining
+Tim Hortons,Yes,No,3.4/5,21,6095,Cafe
+Jollibee,Yes,No,3.3/5,31,6987,Fast Food
+Seafood Bay,Yes,No,4.8/5,17,16673,Casual Dining
+Biryani House,Yes,No,3.3/5,30,9626,Fast Food
+Ichiban Boshi,Yes,No,4.2/5,26,7614,Casual Dining
+Curry Kingdom,Yes,No,4.5/5,22,11031,Casual Dining
+Wok & Roll,Yes,No,3.3/5,34,11380,Fast Food
+Pizza Hut,Yes,No,4.8/5,24,10384,Fast Food
+TGI Fridays,Yes,No,4.0/5,36,6845,Casual Dining
+Dragon Palace,Yes,No,4.3/5,30,11759,Fine Dining
+KFC,Yes,No,3.3/5,29,8383,Fast Food
+Popeyes,Yes,No,3.7/5,24,5887,Fast Food
+Dunkin',Yes,No,3.4/5,31,5669,Cafe
+Pad Thai Street,Yes,No,3.4/5,26,8616,Fast Food
+Biryani House,Yes,No,3.5/5,22,8874,Fast Food
+Pasta Palace,Yes,No,3.3/5,20,11698,Casual Dining
+Subway,Yes,No,4.8/5,25,9028,Fast Food
+Dragon Palace,Yes,No,3.4/5,24,10960,Fine Dining
+Pad Thai Street,Yes,No,3.9/5,17,9304,Fast Food
+McDonald's,Yes,No,3.7/5,17,5857,Fast Food
+Sushi King,Yes,No,4.4/5,8,13159,Casual Dining
+Peri Peri,Yes,No,3.7/5,20,9749,Casual Dining
+The Tandoor,Yes,No,4.9/5,28,9307,Casual Dining
+La Mexicana,Yes,No,3.9/5,22,8999,Casual Dining
+Burger King,Yes,No,3.9/5,22,6928,Fast Food
+Peri Peri,Yes,No,4.5/5,24,10997,Casual Dining
+La Mexicana,Yes,No,3.4/5,20,11627,Casual Dining
+Tim Hortons,Yes,No,4.2/5,24,6095,Cafe
+Din Tai Fung,Yes,No,3.2/5,16,13560,Fine Dining
+Yoshinoya,Yes,No,3.6/5,28,11471,Fast Food
+Pepper Lunch,Yes,No,3.5/5,21,11697,Casual Dining
+Dunkin',Yes,No,3.8/5,21,6613,Cafe
+BBQ Tonight,Yes,No,3.4/5,24,12300,Casual Dining
+Pho Saigon,Yes,No,3.2/5,24,8079,Casual Dining
+Starbucks,Yes,No,3.9/5,17,8014,Cafe
+Nando's,Yes,No,3.2/5,24,11480,Casual Dining
+Yoshinoya,Yes,No,4.6/5,23,11489,Fast Food
+Crispy Wings,Yes,No,4.3/5,31,6790,Fast Food
+TGI Fridays,Yes,No,3.9/5,20,8501,Casual Dining
+The Tandoor,Yes,No,4.8/5,20,7914,Casual Dining
+Spice Garden,Yes,No,3.4/5,18,10189,Casual Dining
+BBQ Tonight,Yes,No,4.2/5,18,10183,Casual Dining
+Shawarma Zone,Yes,No,4.1/5,20,12804,Fast Food
+Costa Coffee,Yes,No,4.7/5,20,6593,Cafe
+La Mexicana,Yes,No,3.3/5,10,8653,Casual Dining
+Tim Hortons,Yes,No,3.5/5,17,9161,Cafe
+Hardee's,Yes,No,3.4/5,29,7759,Fast Food
+Pad Thai Street,Yes,No,4.5/5,21,11343,Fast Food
+Pasta Palace,Yes,No,3.7/5,15,13995,Casual Dining
+The Burger Lab,Yes,No,4.5/5,21,11657,Fast Food
+Momo Magic,Yes,No,4.3/5,21,8952,Fast Food
+Peri Peri,Yes,No,3.8/5,20,13189,Casual Dining
+Crispy Wings,Yes,No,4.2/5,15,7130,Fast Food
+Popeyes,Yes,No,4.8/5,23,7927,Fast Food
+Tim Hortons,Yes,No,4.3/5,43,11370,Cafe
+Momo Magic,Yes,No,4.0/5,35,14106,Fast Food
+Yoshinoya,Yes,No,4.3/5,41,21021,Fast Food
+Dunkin',Yes,No,4.6/5,43,11063,Cafe
+Dragon Palace,Yes,No,3.4/5,35,19838,Fine Dining
+Seafood Bay,Yes,No,4.3/5,35,35646,Casual Dining
+Pho Saigon,Yes,No,3.2/5,37,15963,Casual Dining
+La Mexicana,Yes,No,3.5/5,36,14937,Casual Dining
+Wok & Roll,Yes,No,3.3/5,37,19593,Fast Food
+Sushi King,Yes,No,4.4/5,43,19533,Casual Dining
+Popeyes,Yes,No,4.0/5,20,10559,Fast Food
+Falafel House,Yes,No,3.8/5,25,11129,Fast Food
+Burger King,Yes,No,3.3/5,18,8304,Fast Food
+Tim Hortons,Yes,No,4.3/5,18,7653,Cafe
+Jollibee,Yes,No,4.7/5,20,11991,Fast Food
+Crispy Wings,Yes,No,3.7/5,20,8472,Fast Food
+Seoul Garden,Yes,No,4.2/5,18,16681,Casual Dining
+McDonald's,Yes,No,3.5/5,16,8718,Fast Food
+The Burger Lab,Yes,No,4.5/5,22,8482,Fast Food
+Biryani House,Yes,No,4.3/5,13,7917,Fast Food
+Crispy Wings,Yes,No,3.3/5,17,11318,Fast Food
+McDonald's,Yes,No,4.3/5,14,7576,Fast Food
+Thai Express,Yes,No,4.1/5,14,12530,Fast Food
+Dragon Palace,Yes,No,3.8/5,18,12938,Fine Dining
+Tim Hortons,Yes,No,4.4/5,12,6198,Cafe
+Pad Thai Street,Yes,No,4.2/5,18,9784,Fast Food
+Peri Peri,Yes,No,4.4/5,12,15238,Casual Dining
+Seafood Bay,Yes,No,4.5/5,16,23606,Casual Dining
+TGI Fridays,Yes,No,4.5/5,15,9959,Casual Dining
+Curry Kingdom,Yes,No,4.3/5,18,11153,Casual Dining
+Shawarma Zone,Yes,No,4.5/5,12,6832,Fast Food
+The Burger Lab,Yes,No,3.8/5,12,5399,Fast Food
+Thai Express,Yes,No,3.6/5,16,10386,Fast Food
+Domino's,Yes,No,3.8/5,13,9963,Fast Food
+La Mexicana,Yes,No,4.8/5,15,7807,Casual Dining
+Nando's,Yes,No,4.1/5,17,8298,Casual Dining
+Seafood Bay,Yes,No,3.6/5,9,13097,Casual Dining
+Curry Kingdom,Yes,No,4.5/5,13,6073,Casual Dining
+Pepper Lunch,Yes,No,3.8/5,17,7636,Casual Dining
+Pad Thai Street,Yes,No,4.6/5,15,8659,Fast Food
+Din Tai Fung,Yes,No,4.4/5,8,13166,Fine Dining
+Starbucks,Yes,No,4.3/5,24,5369,Cafe
+Popeyes,Yes,No,3.6/5,15,6278,Fast Food
+Crispy Wings,Yes,No,3.7/5,9,6380,Fast Food
+Yoshinoya,Yes,No,3.4/5,16,10048,Fast Food
+Peri Peri,Yes,No,3.8/5,12,9615,Casual Dining
+La Mexicana,Yes,No,3.5/5,19,8340,Casual Dining
+Domino's,Yes,No,3.5/5,14,7396,Fast Food
+Dunkin',Yes,No,3.6/5,19,5975,Cafe
+Biryani House,Yes,No,3.6/5,11,7065,Fast Food
+Starbucks,Yes,No,3.6/5,13,8095,Cafe
+Tim Hortons,Yes,No,4.6/5,12,7985,Cafe
+Costa Coffee,Yes,No,4.8/5,19,8356,Cafe
+McDonald's,Yes,No,3.3/5,18,7427,Fast Food
+Domino's,Yes,No,4.0/5,14,16007,Fast Food
+Jollibee,Yes,No,4.0/5,11,12075,Fast Food
+The Tandoor,Yes,No,3.5/5,13,9812,Casual Dining
+Hardee's,Yes,No,4.5/5,19,8647,Fast Food
+Pho Saigon,Yes,No,3.7/5,18,9960,Casual Dining
+TGI Fridays,Yes,No,3.3/5,12,12537,Casual Dining
+Crispy Wings,Yes,No,4.2/5,19,11300,Fast Food
+Biryani House,Yes,No,4.2/5,17,9171,Fast Food
+Seafood Bay,Yes,No,4.8/5,19,18889,Casual Dining
+Jollibee,Yes,No,3.5/5,17,12956,Fast Food
+Nando's,Yes,No,4.0/5,16,8742,Casual Dining
+Starbucks,Yes,No,4.8/5,15,8746,Cafe
+Yoshinoya,Yes,No,4.5/5,20,9816,Fast Food
+Momo Magic,Yes,No,4.2/5,13,10414,Fast Food
+Ichiban Boshi,Yes,No,4.5/5,14,11019,Casual Dining
+La Mexicana,Yes,No,4.6/5,12,11235,Casual Dining
+Din Tai Fung,Yes,No,3.8/5,35,18982,Fine Dining
+Sushi King,Yes,No,4.6/5,28,23803,Casual Dining
+Tim Hortons,Yes,No,3.6/5,28,10967,Cafe
+TGI Fridays,Yes,No,3.3/5,31,15026,Casual Dining
+McDonald's,Yes,No,3.8/5,27,12857,Fast Food
+Pho Saigon,Yes,No,3.3/5,34,16090,Casual Dining
+Pizza Hut,Yes,No,3.8/5,18,18206,Fast Food
+Wok & Roll,Yes,No,4.9/5,24,25382,Fast Food
+Dragon Palace,Yes,No,3.5/5,27,26209,Fine Dining
+Shawarma Zone,Yes,No,4.4/5,21,16767,Fast Food
+Curry Kingdom,Yes,No,4.0/5,17,6983,Casual Dining
+Pepper Lunch,Yes,No,4.6/5,15,7537,Casual Dining
+Sushi King,Yes,No,4.3/5,18,8813,Casual Dining
+Din Tai Fung,Yes,No,3.3/5,22,8819,Fine Dining
+Yoshinoya,Yes,No,3.5/5,25,7477,Fast Food
+Starbucks,Yes,No,4.9/5,16,6811,Cafe
+Domino's,Yes,No,4.8/5,27,7965,Fast Food
+Pho Saigon,Yes,No,3.3/5,18,6238,Casual Dining
+La Mexicana,Yes,No,3.5/5,16,6821,Casual Dining
+Burger King,Yes,No,3.4/5,27,5471,Fast Food
+Subway,Yes,No,4.8/5,27,7123,Fast Food
+BBQ Tonight,Yes,No,3.9/5,16,7839,Casual Dining
+Hardee's,Yes,No,4.5/5,16,5893,Fast Food
+Dunkin',Yes,No,3.9/5,16,6080,Cafe
+Pepper Lunch,Yes,No,3.4/5,21,5867,Casual Dining
+Dragon Palace,Yes,No,3.3/5,19,7676,Fine Dining
+Burger King,Yes,No,3.7/5,19,5039,Fast Food
+Momo Magic,Yes,No,3.7/5,14,3644,Fast Food
+Pad Thai Street,Yes,No,4.2/5,21,6543,Fast Food
+Ichiban Boshi,Yes,No,4.5/5,14,7406,Casual Dining
